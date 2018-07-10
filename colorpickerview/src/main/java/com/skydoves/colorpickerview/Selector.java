@@ -19,10 +19,13 @@ package com.skydoves.colorpickerview;
 
 import android.widget.ImageView;
 
+import com.skydoves.colorpickerview.listeners.ColorListener;
+import com.skydoves.colorpickerview.listeners.ColorPickerViewListener;
+
 public class Selector {
 
     private ImageView selector;
-    private ColorListener colorListener;
+    private ColorPickerViewListener colorListener;
 
     public Selector(ImageView selector, ColorListener colorListener) {
         this.selector = selector;
@@ -33,7 +36,7 @@ public class Selector {
         return selector;
     }
 
-    public ColorListener getColorListener() {
+    public ColorPickerViewListener getColorListener() {
         return colorListener;
     }
 }
